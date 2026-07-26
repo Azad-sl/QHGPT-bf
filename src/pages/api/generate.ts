@@ -8,7 +8,7 @@ import prompts from "@/prompts"
 const PROVIDER_CONFIG = {
   'siliconflow': {
     baseUrl: 'https://api.siliconflow.cn/v1/chat/completions',
-    model: 'Qwen/Qwen3.5-397B-A17B',    // Qwen3.5 旗舰
+    model: 'GLM-4.5-Air',    // Qwen3.5 旗舰Qwen/Qwen3.5-397B-A17B
   },
   '302ai': {
     baseUrl: 'https://api.302.ai/v1/chat/completions',
